@@ -115,13 +115,13 @@ Evaluation set's accuracy (**Top-1**):  **97.3%**
 
 ![TOP-1 confusion matrix - trained ViT](https://github.com/ufal/atrium-page-classification/blob/main/result/plots/20250218-1523_conf_mat.png?raw=true)
 
-#### Result tables
+### Result tables
 
 - Manually ✍ **checked** evaluation dataset results (TOP-3): [model_TOP-3_EVAL.csv](https://github.com/ufal/atrium-page-classification/blob/main/result/tables/20250209-1534_model_1119_3_TOP-3_EVAL.csv) 🔗
 
 - Manually ✍ **checked** evaluation dataset results (TOP-1): [model_TOP-1_EVAL.csv](https://github.com/ufal/atrium-page-classification/blob/main/result/tables/20250218-1519_model_1119_3_TOP-1_EVAL.csv) 🔗
 
-#### Table columns
+### Table columns
 
 - **FILE** - name of the file
 - **PAGE** - number of the page
@@ -129,13 +129,13 @@ Evaluation set's accuracy (**Top-1**):  **97.3%**
 - **SCORE-N** - score of the category 🏷️, guess TOP-N
 - **TRUE** - actual label of the category 🏷️
 
-### Contacts 📧
+## Contacts 📧
 
 For support write to 📧 lutsai.k@gmail.com 📧
 
 Official repository: UFAL [^3]
 
-### Acknowledgements 🙏
+## Acknowledgements 🙏
 
 - **Developed by** UFAL [^5] 👥
 - **Funded by** ATRIUM [^4]  💰
